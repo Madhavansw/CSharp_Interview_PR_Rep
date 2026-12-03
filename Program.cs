@@ -227,6 +227,7 @@ namespace ConsoleApp1
             Console.WriteLine();
         }
 
+
         public static void PrintNumberAse(int? number)
         {
             for(int? i = 0; i <= number; i++)
